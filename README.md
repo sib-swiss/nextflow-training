@@ -1,5 +1,9 @@
 # Nextflow in Action: Build Smarter, Faster, Reproducible Pipelines
 
+<p align="center">
+    <img src="docs/assets/images/flyer_nextflow.png" alt="Flyer" width="50%">
+</p>
+
 ![Static Badge](https://img.shields.io/badge/release%20date-november%202025-%230DC09D)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24918713.svg)](https://doi.org/10.5281/zenodo.24918713)
