@@ -505,3 +505,7 @@ This native report complements the domain‑specific Phyloseq HTML:
 - TaxoFlow uses **conditional execution** both at the entry point and inside the workflow to adapt to different input sources and to toggle optional reporting steps.
 - Custom analysis code (RMarkdown, Krona, Phyloseq) is wrapped as **Nextflow modules**, turning ad‑hoc scripts into reproducible pipeline stages.
 - Nextflow’s **native execution report** provides a built‑in way to understand resource usage and performance, complementing the biological reports produced by the pipeline.
+
+## Additional tips
+
+[:fontawesome-solid-file-pdf: Download the presentation](../assets/pdf/part5.pdf){: .md-button }
