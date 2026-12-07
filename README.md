@@ -1,6 +1,6 @@
 # Nextflow in Action: Build Smarter, Faster, Reproducible Pipelines
 
-![Static Badge](https://img.shields.io/badge/release%20date-march%202025-%230DC09D)
+![Static Badge](https://img.shields.io/badge/release%20date-november%202025-%230DC09D)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19311980.svg)](https://doi.org/10.5281/zenodo.19311980)
 
