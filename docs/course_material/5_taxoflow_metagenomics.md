@@ -12,6 +12,10 @@
 
 [:fontawesome-solid-file-pdf: Download the presentation](../assets/pdf/part4.pdf){: .md-button }
 
+## Lesson
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/ZToNaad-8jg" title="" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen></iframe>
+
 ## Overview of the TaxoFlow project
 
 Let's go to the directory first:

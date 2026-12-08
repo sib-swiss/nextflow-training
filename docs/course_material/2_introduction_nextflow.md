@@ -13,6 +13,10 @@
 
 [:fontawesome-solid-file-pdf: Download the presentation](../assets/pdf/part1.pdf){: .md-button }
 
+## Lesson
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/E2e8_3hk2y8" title="" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen></iframe>
+
 ## Structuring a workflow
 
 We will have a folder for each exercise to maintain the file structure neat and clean. Throughout the exercises we will use always `results` as the output folder within each exercise directory.

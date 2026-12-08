@@ -13,6 +13,10 @@
 
 [:fontawesome-solid-file-pdf: Download the presentation](../assets/pdf/part3.pdf){: .md-button }
 
+## Lesson
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Z002M3eCeLc" title="" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen></iframe>
+
 ## Overview of the RNA-seq pipeline
 
 Let's go to the directory then:

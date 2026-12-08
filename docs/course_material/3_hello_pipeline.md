@@ -12,6 +12,10 @@
 
 [:fontawesome-solid-file-pdf: Download the presentation](../assets/pdf/part2.pdf){: .md-button }
 
+## Lesson
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/8NYeep4cv8g" title="" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen></iframe>
+
 ## Overview of the `hello-pipeline` project
 
 Let's go to the directory then:
